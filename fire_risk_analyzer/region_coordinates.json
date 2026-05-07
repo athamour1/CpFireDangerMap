@@ -1,0 +1,417 @@
+{
+  "_comment": "Pixel (x, y) centres for each Forest Service (Δασαρχείο) cell on the daily fire risk map. Names sourced from gis-perslab.topo.auth.gr (ΟΡΙΑ ΔΑΣΑΡΧΕΙΩΝ, 103 cells). Coordinates are linearly projected and approximate — fine-tune by dragging in `python -m fire_risk_analyzer.server`.",
+  "REGION_COORDINATES": {
+    "Agias": {
+      "x": 456,
+      "y": 514
+    },
+    "Agriniou": {
+      "x": 292,
+      "y": 674
+    },
+    "Athinon D.D": {
+      "x": 571,
+      "y": 780
+    },
+    "Aigaleo": {
+      "x": 535,
+      "y": 758
+    },
+    "Aigiou": {
+      "x": 372,
+      "y": 760
+    },
+    "Alexandroupolis": {
+      "x": 838,
+      "y": 321
+    },
+    "Almyrou": {
+      "x": 449,
+      "y": 599
+    },
+    "Amaliadas": {
+      "x": 265,
+      "y": 802
+    },
+    "Amfilochias": {
+      "x": 242,
+      "y": 650
+    },
+    "Amfissas": {
+      "x": 401,
+      "y": 690
+    },
+    "Argolidas D.D.": {
+      "x": 460,
+      "y": 856
+    },
+    "Aridaias": {
+      "x": 374,
+      "y": 309
+    },
+    "Arnaias": {
+      "x": 571,
+      "y": 388
+    },
+    "Artas D.D.": {
+      "x": 240,
+      "y": 581
+    },
+    "Atalantis": {
+      "x": 482,
+      "y": 674
+    },
+    "Veroias": {
+      "x": 397,
+      "y": 383
+    },
+    "Volou": {
+      "x": 479,
+      "y": 559
+    },
+    "Vytinas": {
+      "x": 354,
+      "y": 836
+    },
+    "Goumenissas": {
+      "x": 419,
+      "y": 312
+    },
+    "Grevenon D.D.": {
+      "x": 285,
+      "y": 459
+    },
+    "Gytheiou": {
+      "x": 402,
+      "y": 994
+    },
+    "Didymoteichou": {
+      "x": 877,
+      "y": 248
+    },
+    "Dramas": {
+      "x": 640,
+      "y": 271
+    },
+    "Dodekanisou D.D.": {
+      "x": 1112,
+      "y": 1071
+    },
+    "Edessas": {
+      "x": 382,
+      "y": 341
+    },
+    "Elassonas": {
+      "x": 378,
+      "y": 469
+    },
+    "Zakynthou D.D.": {
+      "x": 185,
+      "y": 823
+    },
+    "Irakleiou D.D.": {
+      "x": 743,
+      "y": 1246
+    },
+    "Thassou": {
+      "x": 685,
+      "y": 359
+    },
+    "Thesprotias D.D.": {
+      "x": 150,
+      "y": 541
+    },
+    "Thessalonikis": {
+      "x": 466,
+      "y": 354
+    },
+    "Thivon": {
+      "x": 513,
+      "y": 725
+    },
+    "Istiaias": {
+      "x": 497,
+      "y": 640
+    },
+    "Ioanninon": {
+      "x": 198,
+      "y": 509
+    },
+    "Kavalas": {
+      "x": 655,
+      "y": 318
+    },
+    "Kalavriton": {
+      "x": 354,
+      "y": 789
+    },
+    "Kalamatas": {
+      "x": 339,
+      "y": 943
+    },
+    "Kalampakas": {
+      "x": 297,
+      "y": 505
+    },
+    "Kapandritiou": {
+      "x": 585,
+      "y": 737
+    },
+    "Karditsas": {
+      "x": 352,
+      "y": 571
+    },
+    "Karpenisiou": {
+      "x": 309,
+      "y": 627
+    },
+    "Kassandras": {
+      "x": 529,
+      "y": 463
+    },
+    "Kastorias D.D.": {
+      "x": 255,
+      "y": 392
+    },
+    "Kerkyras D.D.": {
+      "x": 78,
+      "y": 522
+    },
+    "Kefallinias D.D.": {
+      "x": 161,
+      "y": 750
+    },
+    "Kilkis": {
+      "x": 468,
+      "y": 305
+    },
+    "Kozanis": {
+      "x": 341,
+      "y": 413
+    },
+    "Konitsas": {
+      "x": 208,
+      "y": 444
+    },
+    "Korinthou": {
+      "x": 450,
+      "y": 816
+    },
+    "Kykladon D.D.": {
+      "x": 796,
+      "y": 949
+    },
+    "Kymis": {
+      "x": 606,
+      "y": 713
+    },
+    "Kynourias": {
+      "x": 439,
+      "y": 902
+    },
+    "Kyparissias": {
+      "x": 311,
+      "y": 911
+    },
+    "Lagada": {
+      "x": 512,
+      "y": 347
+    },
+    "Lamias": {
+      "x": 412,
+      "y": 627
+    },
+    "Larisis": {
+      "x": 415,
+      "y": 524
+    },
+    "Lasithiou D.D.": {
+      "x": 876,
+      "y": 1254
+    },
+    "Lauriou": {
+      "x": 601,
+      "y": 812
+    },
+    "Lebadeias": {
+      "x": 456,
+      "y": 708
+    },
+    "Lesvou D.D": {
+      "x": 875,
+      "y": 584
+    },
+    "Leykadas D.D.": {
+      "x": 175,
+      "y": 671
+    },
+    "Lidorikiou": {
+      "x": 364,
+      "y": 697
+    },
+    "Limnis": {
+      "x": 521,
+      "y": 658
+    },
+    "Megaron": {
+      "x": 508,
+      "y": 783
+    },
+    "Mesologgiou": {
+      "x": 271,
+      "y": 710
+    },
+    "Metsovou": {
+      "x": 243,
+      "y": 493
+    },
+    "Molaon": {
+      "x": 464,
+      "y": 983
+    },
+    "Mouzakiou": {
+      "x": 296,
+      "y": 570
+    },
+    "Naousas": {
+      "x": 368,
+      "y": 367
+    },
+    "Naupaktou": {
+      "x": 330,
+      "y": 694
+    },
+    "Neurokopiou": {
+      "x": 597,
+      "y": 257
+    },
+    "Nigritas": {
+      "x": 555,
+      "y": 328
+    },
+    "Xanthis": {
+      "x": 718,
+      "y": 289
+    },
+    "Xilokastrou": {
+      "x": 404,
+      "y": 782
+    },
+    "Olympias": {
+      "x": 311,
+      "y": 862
+    },
+    "Parnithas": {
+      "x": 568,
+      "y": 753
+    },
+    "Patron": {
+      "x": 310,
+      "y": 767
+    },
+    "Piraeus": {
+      "x": 469,
+      "y": 1071
+    },
+    "Pentelis": {
+      "x": 589,
+      "y": 777
+    },
+    "Pierias D.D.": {
+      "x": 415,
+      "y": 423
+    },
+    "Polygyrou": {
+      "x": 546,
+      "y": 418
+    },
+    "Porou": {
+      "x": 519,
+      "y": 871
+    },
+    "Prevezas": {
+      "x": 187,
+      "y": 587
+    },
+    "Pyrgou": {
+      "x": 296,
+      "y": 826
+    },
+    "Rethymnou D.D.": {
+      "x": 680,
+      "y": 1228
+    },
+    "Podopis D.D": {
+      "x": 785,
+      "y": 296
+    },
+    "Samou D.D": {
+      "x": 964,
+      "y": 826
+    },
+    "Serron": {
+      "x": 570,
+      "y": 304
+    },
+    "Sidirokastrou": {
+      "x": 519,
+      "y": 272
+    },
+    "Skopelou": {
+      "x": 563,
+      "y": 612
+    },
+    "Soufliou": {
+      "x": 866,
+      "y": 299
+    },
+    "Spartis": {
+      "x": 409,
+      "y": 933
+    },
+    "Spercheiadas": {
+      "x": 359,
+      "y": 633
+    },
+    "Stavrou": {
+      "x": 551,
+      "y": 357
+    },
+    "Stavroupolis": {
+      "x": 688,
+      "y": 281
+    },
+    "Trikalon": {
+      "x": 315,
+      "y": 533
+    },
+    "Tripolis": {
+      "x": 382,
+      "y": 872
+    },
+    "Tsotyliou": {
+      "x": 280,
+      "y": 419
+    },
+    "Florinas D.D.": {
+      "x": 292,
+      "y": 349
+    },
+    "Fourna": {
+      "x": 332,
+      "y": 612
+    },
+    "Chalkidas": {
+      "x": 567,
+      "y": 697
+    },
+    "Chanion D.D": {
+      "x": 587,
+      "y": 1214
+    },
+    "Chiou D.D": {
+      "x": 850,
+      "y": 705
+    }
+  }
+}

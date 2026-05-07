@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+dist/
+build/
+*.egg
+
+# Project runtime output — downloaded maps + computed risk JSON.
+# Everything in output/ is regenerated on demand from the upstream site.
+output/
+*.jpg
+*.jpeg
+*.png
+# …but keep any image assets the repo intentionally ships (none today).
+!fire_risk_analyzer/**/*.png
+!fire_risk_analyzer/**/*.jpg
+!docs/**/*.png
+
+# Local-only environment / secrets
+.env
+.env.*
+!.env.example
+
+# Editor / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db

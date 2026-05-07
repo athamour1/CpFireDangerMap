@@ -1,0 +1,30 @@
+[build-system]
+requires      = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name        = "cp-fire-danger-map"
+version     = "0.1.0"
+description = "Extracts daily fire danger levels from the Greek Civil Protection fire risk map"
+readme      = "README.md"
+license     = { text = "MIT" }
+requires-python = ">=3.12"
+
+dependencies = [
+    "opencv-python-headless>=4.9.0,<5.0",
+    "numpy>=1.26.0,<3.0",
+    "requests>=2.31.0,<3.0",
+    "beautifulsoup4>=4.12.0,<5.0",
+]
+
+[project.scripts]
+# Installs a `fire-risk` CLI command after `pip install -e .`
+fire-risk        = "fire_risk_analyzer.__main__:main"
+fire-risk-server = "fire_risk_analyzer.server:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["fire_risk_analyzer*"]
+
+[tool.setuptools.package-data]
+fire_risk_analyzer = ["region_coordinates.json", "overlay_polygons.json"]
